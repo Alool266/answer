@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مراجعة معلومات تأسيس الشركات — OBIC</title>
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <img class="logo" src="logo.png" alt="OBIC" width="48" height="48">
+      <div>
+        <h1 id="page-title"></h1>
+        <p id="page-sub" class="sub"></p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <div class="lang" role="group" aria-label="Language">
+        <button type="button" data-lang="ar" lang="ar">العربية</button>
+        <button type="button" data-lang="zh" lang="zh">中文</button>
+      </div>
+      <span id="save-status" class="save-status" aria-live="polite"></span>
+    </div>
+  </div>
+  <nav id="toc" class="toc" aria-label="sections"></nav>
+</header>
+<main id="app"></main>
+<footer class="bottom">OBIC</footer>
+<div id="print-area" class="print-area"></div>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
