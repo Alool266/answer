@@ -361,9 +361,6 @@
   }
 
   function emailAnswers() {
-    var name = "obic-boss-answers-" + stamp() + ".html";
-    var html = printableHtml(true);
-    download(name, html, "text/html");
     setEmailStatus(t("emailSending"));
     var payload = {
       accessKey: "5f797842f6f1a2adf0a8286d8756ef587180fa80869d6ac8da384c0b700261e7",
